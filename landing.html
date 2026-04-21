@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Join the Speech EZ Community — Courses, Live Q&As & Parent Support</title>
+  <meta name="description" content="Join 300+ families in the Speech EZ community. Access exclusive speech therapy courses, live Q&As with Kelsey Timler CCC-SLP, and connect with parents on the same journey. Try free for 7 days.">
+  <meta name="keywords" content="speech therapy community, parent coaching, speech development courses, speech delay support, SLP online">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="Join the Speech EZ Community">
+  <meta property="og:description" content="Exclusive courses, live Q&As, and a supportive parent community — led by Kelsey Timler, CCC-SLP.">
+  <meta property="og:type" content="website">
+  
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🗣️</text></svg>">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/landing.css">
+</head>
+<body>
+  <div class="landing">
+    <!-- Navigation -->
+    <nav class="landing-nav" id="landing-nav">
+      <a href="/" class="landing-nav__logo">
+        <img src="assets/images/logo.png" alt="Speech EZ" class="landing-nav__logo-img" style="height: 36px;">
+      </a>
+      <div class="landing-nav__links">
+        <a href="#features" class="landing-nav__link">Features</a>
+        <a href="#courses" class="landing-nav__link">Courses</a>
+        <a href="#pricing" class="landing-nav__link">Pricing</a>
+        <a href="#faq" class="landing-nav__link">FAQ</a>
+        <a href="#waitlist" class="btn btn--primary btn--sm">Join Waitlist →</a>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="landing-hero">
+      <div class="landing-hero__content" style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-3xl); align-items: center; text-align: left; max-width: 1100px;">
+        <div>
+          <div class="landing-hero__eyebrow">
+            Now open — Limited founding member spots
+          </div>
+          <h1 class="landing-hero__title">
+            Your child's speech journey<br>
+            <span>doesn't end at the clinic door.</span>
+          </h1>
+          <p class="landing-hero__subtitle" style="margin-left: 0;">
+            Join a private community of parents who are turning everyday moments into speech-building opportunities — with expert guidance, video courses, and live support from Kelsey Timler, CCC-SLP.
+          </p>
+          <div class="landing-hero__cta" style="justify-content: flex-start;">
+            <form class="waitlist-form waitlist-form--hero" id="hero-waitlist-form" onsubmit="handleWaitlist(event, this)">
+              <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <input type="email" name="email" placeholder="Enter your email" required class="waitlist-input" style="flex: 1; min-width: 220px; padding: 14px 18px; border-radius: var(--radius-lg); border: 2px solid var(--color-primary); font-size: 16px; font-family: var(--font-body);">
+                <button type="submit" class="btn btn--primary btn--lg">Join the Waitlist →</button>
+              </div>
+              <p class="waitlist-msg" style="font-size: 13px; color: var(--color-text-muted); margin-top: 8px;">🔒 Be first to know when we launch. No spam, ever.</p>
+            </form>
+          </div>
+          <div class="landing-hero__proof" style="justify-content: flex-start;">
+            <div class="landing-hero__proof-avatars">
+              <div class="avatar avatar--primary" style="border: 3px solid white;">SM</div>
+              <div class="avatar avatar--accent" style="border: 3px solid white; margin-left: -10px;">JR</div>
+              <div class="avatar avatar--navy" style="border: 3px solid white; margin-left: -10px;">DK</div>
+              <div class="avatar avatar--primary" style="border: 3px solid white; margin-left: -10px;">AP</div>
+              <div class="avatar avatar--accent" style="border: 3px solid white; margin-left: -10px;">EC</div>
+            </div>
+            <p class="landing-hero__proof-text">
+              Trusted by <strong>300+ families</strong> across DFW
+            </p>
+          </div>
+        </div>
+        <div class="landing-hero__image" style="position: relative;">
+          <img src="assets/images/hero-therapy.jpg" alt="Speech therapist working with a child using flash cards" style="width: 100%; border-radius: var(--radius-2xl); box-shadow: 0 20px 60px rgba(0,0,0,0.15); aspect-ratio: 1; object-fit: cover;">
+          <div style="position: absolute; bottom: -12px; right: -12px; background: white; padding: 12px 20px; border-radius: var(--radius-lg); box-shadow: 0 4px 20px rgba(0,0,0,0.1); display: flex; align-items: center; gap: 8px;">
+            <img src="assets/images/kelsey-headshot.jpg" alt="Kelsey Timler" style="width: 40px; height: 40px; border-radius: 50%; object-fit: cover;">
+            <div>
+              <div style="font-family: var(--font-heading); font-weight: 700; font-size: 13px; color: var(--color-navy);">Kelsey Timler</div>
+              <div style="font-size: 11px; color: var(--color-text-muted);">CCC-SLP · Your Guide</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- The Problem -->
+    <section class="landing-section landing-animate" id="problem">
+      <div class="landing-section__eyebrow">The Reality</div>
+      <h2 class="landing-section__title">Therapy is 1 hour a week.<br>The other 167 hours matter too.</h2>
+      <p class="landing-section__subtitle">
+        Most parents leave sessions wondering "Am I doing this right at home?" You're not alone — and you don't have to figure it out on your own.
+      </p>
+      <div class="features-grid">
+        <div class="feature-card">
+          <img src="assets/images/svc-language.jpg" alt="Parent reading with child" style="width: 100%; height: 180px; object-fit: cover; border-radius: var(--radius-lg); margin-bottom: var(--space-md);">
+          <h3 class="feature-card__title">Feeling overwhelmed</h3>
+          <p class="feature-card__text">Google gives you 50 conflicting answers. You need one trusted source who knows your child's situation.</p>
+        </div>
+        <div class="feature-card">
+          <img src="assets/images/svc-speech.jpg" alt="Speech therapy mirror exercise" style="width: 100%; height: 180px; object-fit: cover; border-radius: var(--radius-lg); margin-bottom: var(--space-md);">
+          <h3 class="feature-card__title">Unsure what's normal</h3>
+          <p class="feature-card__text">Is your 2-year-old's speech delay typical? Should you worry about that lisp? You need clear, age-specific guidance.</p>
+        </div>
+        <div class="feature-card">
+          <img src="assets/images/svc-fluency.jpg" alt="Therapist and child working on fluency" style="width: 100%; height: 180px; object-fit: cover; border-radius: var(--radius-lg); margin-bottom: var(--space-md);">
+          <h3 class="feature-card__title">Feeling isolated</h3>
+          <p class="feature-card__text">None of your friends "get it." You need a community of parents who understand what you're going through.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="landing-section landing-section--gray landing-animate" id="features">
+      <div class="landing-section__inner">
+        <div class="landing-section__eyebrow">What's Inside</div>
+        <h2 class="landing-section__title">Everything you need — in one place.</h2>
+        <p class="landing-section__subtitle">
+          A private community platform built specifically for Speech EZ families.
+        </p>
+        <div class="features-grid">
+          <div class="feature-card">
+            <img src="assets/images/svc-speech.jpg" alt="Video speech therapy course" style="width: 100%; height: 160px; object-fit: cover; border-radius: var(--radius-md); margin-bottom: var(--space-md);">
+            <h3 class="feature-card__title">Video Courses</h3>
+            <p class="feature-card__text">Self-paced courses on speech practice, feeding, myofunctional therapy, milestones, and fluency. Watch on your schedule.</p>
+          </div>
+          <div class="feature-card">
+            <img src="assets/images/kelsey-headshot.jpg" alt="Kelsey Timler headshot" style="width: 100%; height: 160px; object-fit: cover; object-position: top; border-radius: var(--radius-md); margin-bottom: var(--space-md);">
+            <h3 class="feature-card__title">Live Q&A Sessions</h3>
+            <p class="feature-card__text">Weekly live sessions with Kelsey where you can ask anything about your child's speech journey. Real answers, not Google guesses.</p>
+          </div>
+          <div class="feature-card">
+            <img src="assets/images/svc-language.jpg" alt="Parent and child reading together" style="width: 100%; height: 160px; object-fit: cover; border-radius: var(--radius-md); margin-bottom: var(--space-md);">
+            <h3 class="feature-card__title">Parent Community</h3>
+            <p class="feature-card__text">Connect with other families who understand. Share wins, ask questions, and cheer each other on. You're not doing this alone.</p>
+          </div>
+          <div class="feature-card">
+            <img src="assets/images/svc-feeding.jpg" alt="Feeding therapy with toddler" style="width: 100%; height: 160px; object-fit: cover; border-radius: var(--radius-md); margin-bottom: var(--space-md);">
+            <h3 class="feature-card__title">Events & Workshops</h3>
+            <p class="feature-card__text">Hands-on workshops on feeding strategies, practice games, and more. RSVP and join from anywhere.</p>
+          </div>
+          <div class="feature-card">
+            <img src="assets/images/svc-myo.jpg" alt="Child blowing bubbles for oral motor exercise" style="width: 100%; height: 160px; object-fit: cover; border-radius: var(--radius-md); margin-bottom: var(--space-md);">
+            <h3 class="feature-card__title">Gamified Progress</h3>
+            <p class="feature-card__text">Earn XP for engaging, level up, and unlock new courses and badges. Making the journey fun keeps you consistent.</p>
+          </div>
+          <div class="feature-card">
+            <img src="assets/images/svc-sleep.jpg" alt="Downloadable resources for parents" style="width: 100%; height: 160px; object-fit: cover; border-radius: var(--radius-md); margin-bottom: var(--space-md);">
+            <h3 class="feature-card__title">Downloadable Resources</h3>
+            <p class="feature-card__text">Practice worksheets, milestone checklists, and activity guides you can print and use immediately at home.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Courses Preview -->
+    <section class="landing-section landing-animate" id="courses">
+      <div class="landing-section__eyebrow">The Courses</div>
+      <h2 class="landing-section__title">Expert-led courses you can watch anytime.</h2>
+      <p class="landing-section__subtitle">
+        5 comprehensive courses built by Kelsey from real clinical experience helping hundreds of families.
+      </p>
+      <div class="courses-preview">
+        <div class="course-preview-card" style="border-top: 3px solid var(--color-primary);">
+          <div class="course-preview-card__header">
+            <img src="assets/images/hero-therapy.jpg" alt="Speech at Home" style="width: 48px; height: 48px; border-radius: var(--radius-md); object-fit: cover;">
+            <div class="course-preview-card__info">
+              <h4>Speech at Home Bootcamp</h4>
+              <p>3 modules · 8 lessons</p>
+            </div>
+          </div>
+          <div class="course-preview-card__body">
+            <p class="course-preview-card__desc">The essential parent coaching course. Learn practical techniques to support your child's speech between therapy sessions — in just 5 minutes a day.</p>
+          </div>
+        </div>
+        <div class="course-preview-card" style="border-top: 3px solid var(--color-accent);">
+          <div class="course-preview-card__header">
+            <img src="assets/images/svc-myo.jpg" alt="Myo therapy" style="width: 48px; height: 48px; border-radius: var(--radius-md); object-fit: cover;">
+            <div class="course-preview-card__info">
+              <h4>Myofunctional Therapy 101</h4>
+              <p>2 modules · 5 lessons</p>
+            </div>
+          </div>
+          <div class="course-preview-card__body">
+            <p class="course-preview-card__desc">Understand how oral muscle function affects speech, breathing, and feeding. Learn what myo therapy is and when your child might need it.</p>
+          </div>
+        </div>
+        <div class="course-preview-card" style="border-top: 3px solid #5B9BD5;">
+          <div class="course-preview-card__header">
+            <img src="assets/images/svc-feeding.jpg" alt="Feeding therapy" style="width: 48px; height: 48px; border-radius: var(--radius-md); object-fit: cover;">
+            <div class="course-preview-card__info">
+              <h4>Feeding Foundations</h4>
+              <p>2 modules · 4 lessons</p>
+            </div>
+          </div>
+          <div class="course-preview-card__body">
+            <p class="course-preview-card__desc">Help your picky eater expand their diet with evidence-based strategies for sensory-based feeding challenges and mealtime peace.</p>
+          </div>
+        </div>
+        <div class="course-preview-card" style="border-top: 3px solid #9B59B6;">
+          <div class="course-preview-card__header">
+            <img src="assets/images/svc-language.jpg" alt="Language milestones" style="width: 48px; height: 48px; border-radius: var(--radius-md); object-fit: cover;">
+            <div class="course-preview-card__info">
+              <h4>Milestone Mastery</h4>
+              <p>2 modules · 4 lessons</p>
+            </div>
+          </div>
+          <div class="course-preview-card__body">
+            <p class="course-preview-card__desc">Your age-by-age guide to speech and language development. Know exactly what to expect and when to seek professional help.</p>
+          </div>
+        </div>
+        <div class="course-preview-card" style="border-top: 3px solid #F2C94C;">
+          <div class="course-preview-card__header">
+            <img src="assets/images/svc-fluency.jpg" alt="Fluency confidence" style="width: 48px; height: 48px; border-radius: var(--radius-md); object-fit: cover;">
+            <div class="course-preview-card__info">
+              <h4>Fluency Confidence</h4>
+              <p>1 module · 2 lessons</p>
+            </div>
+          </div>
+          <div class="course-preview-card__body">
+            <p class="course-preview-card__desc">Strategies for families navigating stuttering. Build fluency skills and communication confidence with proven approaches.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="landing-section landing-section--gray landing-animate" id="testimonials">
+      <div class="landing-section__inner">
+        <div class="landing-section__eyebrow">What Parents Say</div>
+        <h2 class="landing-section__title">Real families. Real results.</h2>
+        <p class="landing-section__subtitle">
+          Hear from parents who are already on this journey.
+        </p>
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <p class="testimonial-card__text">"My 3-year-old said his first full sentence after just two months. The bootcamp strategies plus having a community to lean on made ALL the difference. I finally feel like I know what I'm doing."</p>
+            <div class="testimonial-card__author">
+              <div class="avatar avatar--accent avatar--sm">SM</div>
+              <div>
+                <div class="testimonial-card__name">Sarah M.</div>
+                <div class="testimonial-card__role">Mom of 3-year-old, Member since Feb</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <p class="testimonial-card__text">"As a dad, I felt lost in the therapy process. This community gave me practical tools I could actually use. The 5-minute game ideas are brilliant — my son doesn't even realize he's doing speech work!"</p>
+            <div class="testimonial-card__author">
+              <div class="avatar avatar--navy avatar--sm">DK</div>
+              <div>
+                <div class="testimonial-card__name">David K.</div>
+                <div class="testimonial-card__role">Dad of 4-year-old, Member since Feb</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <p class="testimonial-card__text">"The feeding course alone was worth the membership. My daughter went from eating 5 foods to 15 in a month. Kelsey breaks everything down in a way that actually makes sense and feels doable."</p>
+            <div class="testimonial-card__author">
+              <div class="avatar avatar--primary avatar--sm">JR</div>
+              <div>
+                <div class="testimonial-card__name">Jessica R.</div>
+                <div class="testimonial-card__role">Mom of 2-year-old, Member since Feb</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Meet Kelsey -->
+    <section class="landing-section landing-animate" id="about">
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-3xl); align-items: center;">
+        <div>
+          <div class="landing-section__eyebrow">Your Guide</div>
+          <h2 class="landing-section__title">Meet Kelsey Timler, CCC-SLP</h2>
+          <p style="font-size: var(--font-size-sm); line-height: 1.8; color: var(--color-text-light); margin-bottom: var(--space-lg);">
+            Kelsey is a certified speech-language pathologist who has helped <strong>300+ families</strong> across the DFW area navigate speech delays, feeding challenges, and myofunctional disorders.
+          </p>
+          <p style="font-size: var(--font-size-sm); line-height: 1.8; color: var(--color-text-light); margin-bottom: var(--space-lg);">
+            She built this community because she saw the same pattern over and over: parents leaving therapy sessions motivated but unsure how to follow through at home. This platform bridges that gap.
+          </p>
+          <div style="display: flex; gap: var(--space-lg);">
+            <div>
+              <div style="font-family: var(--font-heading); font-size: var(--font-size-xl); font-weight: 800; color: var(--color-primary);">300+</div>
+              <div style="font-size: var(--font-size-xs); color: var(--color-text-muted);">Families Helped</div>
+            </div>
+            <div>
+              <div style="font-family: var(--font-heading); font-size: var(--font-size-xl); font-weight: 800; color: var(--color-accent);">CCC-SLP</div>
+              <div style="font-size: var(--font-size-xs); color: var(--color-text-muted);">ASHA Certified</div>
+            </div>
+            <div>
+              <div style="font-family: var(--font-heading); font-size: var(--font-size-xl); font-weight: 800; color: var(--color-navy);">DFW</div>
+              <div style="font-size: var(--font-size-xs); color: var(--color-text-muted);">Texas Based</div>
+            </div>
+          </div>
+        </div>
+        <div style="position: relative;">
+          <img src="assets/images/kelsey-headshot.jpg" alt="Kelsey Timler, CCC-SLP — Speech EZ Founder" style="width: 100%; border-radius: var(--radius-2xl); box-shadow: 0 20px 60px rgba(0,0,0,0.12); object-fit: cover; aspect-ratio: 4/5;">
+          <div style="position: absolute; bottom: -16px; left: 50%; transform: translateX(-50%); background: white; padding: 10px 24px; border-radius: var(--radius-full); box-shadow: 0 4px 20px rgba(0,0,0,0.1); font-family: var(--font-heading); font-weight: 600; font-size: var(--font-size-sm); color: var(--color-navy); white-space: nowrap;">Kelsey Timler · CCC-SLP</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="landing-section landing-section--gray landing-animate" id="pricing">
+      <div class="landing-section__inner" style="text-align: center;">
+        <div class="landing-section__eyebrow">Pricing</div>
+        <h2 class="landing-section__title" style="max-width: none;">Simple pricing. Massive value.</h2>
+        <p class="landing-section__subtitle" style="margin-left: auto; margin-right: auto;">
+          Less than the cost of a single therapy session — and you get access to everything.
+        </p>
+        <div class="pricing-grid">
+
+          <!-- Founding Member -->
+          <div class="pricing-card pricing-card--featured">
+            <div class="pricing-card__badge pricing-card__badge--urgency">🔥 Founding Member</div>
+            <div class="pricing-card__header">
+              <div class="pricing-card__name">Founding Member</div>
+              <div class="pricing-card__strikethrough">$49/month</div>
+              <div class="pricing-card__price">
+                <span class="pricing-card__currency">$</span>
+                <span class="pricing-card__amount">29</span>
+                <span class="pricing-card__period">/month</span>
+              </div>
+              <p class="pricing-card__tagline">Locked in forever · Cancel anytime</p>
+            </div>
+            <div class="pricing-card__body">
+              <ul class="pricing-card__features">
+                <li class="pricing-card__feature"><span class="pricing-card__feature-check">✓</span> All 5 video courses (23+ lessons)</li>
+                <li class="pricing-card__feature"><span class="pricing-card__feature-check">✓</span> Weekly live Q&A with Kelsey</li>
+                <li class="pricing-card__feature"><span class="pricing-card__feature-check">✓</span> Private parent community</li>
+                <li class="pricing-card__feature"><span class="pricing-card__feature-check">✓</span> Monthly challenges & accountability</li>
+                <li class="pricing-card__feature"><span class="pricing-card__feature-check">✓</span> Exercise video library</li>
+                <li class="pricing-card__feature"><span class="pricing-card__feature-check">✓</span> Downloadable worksheets & checklists</li>
+                <li class="pricing-card__feature"><span class="pricing-card__feature-check">✓</span> Founding member badge & recognition</li>
+                <li class="pricing-card__feature"><span class="pricing-card__feature-check">✓</span> Price locked — never increases</li>
+              </ul>
+              <div class="pricing-card__cta">
+                <form class="waitlist-form" id="founding-waitlist-form" onsubmit="handleWaitlist(event, this)">
+                  <input type="email" name="email" placeholder="Your email" required class="waitlist-input" style="width: 100%; padding: 12px 16px; border-radius: var(--radius-lg); border: 2px solid rgba(255,255,255,0.4); background: rgba(255,255,255,0.15); color: white; font-size: 15px; font-family: var(--font-body); margin-bottom: 8px;" >
+                  <button type="submit" class="btn btn--primary" style="width: 100%; background: white; color: var(--color-primary); font-weight: 700;">Reserve My Founding Spot →</button>
+                </form>
+              </div>
+              <p class="pricing-card__seats">🔥 Only 50 founding spots — <strong id="seats-remaining">38</strong> remaining</p>
+              <p class="pricing-card__guarantee">🔒 Join the waitlist — launching soon!</p>
+            </div>
+          </div>
+
+          <!-- Standard / Annual -->
+          <div class="pricing-card">
+            <div class="pricing-card__badge">Best Value</div>
+            <div class="pricing-card__header">
+              <div class="pricing-card__name">Annual Plan</div>
+              <div class="pricing-card__strikethrough">$588/year ($49 × 12)</div>
+              <div class="pricing-card__price">
+                <span class="pricing-card__currency">$</span>
+                <span class="pricing-card__amount">397</span>
+                <span class="pricing-card__period">/year</span>
+              </div>
+              <div class="pricing-card__savings">Save 32% — $191 off</div>
+              <p class="pricing-card__tagline">That's just $33/month</p>
+            </div>
+            <div class="pricing-card__body">
+              <ul class="pricing-card__features">
+                <li class="pricing-card__feature"><span class="pricing-card__feature-check">✓</span> Everything in monthly — at a discount</li>
+                <li class="pricing-card__feature"><span class="pricing-card__feature-check">✓</span> All 5 video courses (23+ lessons)</li>
+                <li class="pricing-card__feature"><span class="pricing-card__feature-check">✓</span> Weekly live Q&A with Kelsey</li>
+                <li class="pricing-card__feature"><span class="pricing-card__feature-check">✓</span> Private parent community</li>
+                <li class="pricing-card__feature"><span class="pricing-card__feature-check">✓</span> Monthly challenges & accountability</li>
+                <li class="pricing-card__feature"><span class="pricing-card__feature-check">✓</span> Exercise video library</li>
+                <li class="pricing-card__feature"><span class="pricing-card__feature-check">✓</span> Downloadable worksheets & checklists</li>
+              </ul>
+              <div class="pricing-card__cta">
+                <form class="waitlist-form" id="annual-waitlist-form" onsubmit="handleWaitlist(event, this)">
+                  <input type="email" name="email" placeholder="Your email" required class="waitlist-input" style="width: 100%; padding: 12px 16px; border-radius: var(--radius-lg); border: 2px solid var(--color-primary); font-size: 15px; font-family: var(--font-body); margin-bottom: 8px;">
+                  <button type="submit" class="btn btn--primary" style="width: 100%;">Join the Waitlist →</button>
+                </form>
+              </div>
+              <p class="pricing-card__guarantee">🔒 Join the waitlist — launching soon!</p>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="pricing-anchor">
+          💡 For reference: a single 1:1 therapy session costs <strong>$150–$200</strong>.<br>
+          The Speech EZ Community gives you <strong>unlimited access</strong> for less than a co-pay.
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="landing-section landing-animate" id="faq">
+      <div style="text-align: center;">
+        <div class="landing-section__eyebrow">FAQ</div>
+        <h2 class="landing-section__title" style="max-width: none;">Questions? We've got answers.</h2>
+        <p class="landing-section__subtitle" style="margin-left: auto; margin-right: auto;"></p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item" onclick="this.classList.toggle('faq-item--open')">
+          <button class="faq-item__question">
+            Is this a replacement for speech therapy?
+            <span class="faq-item__toggle">+</span>
+          </button>
+          <div class="faq-item__answer">
+            No! This community is a <strong>complement</strong> to therapy — not a replacement. Think of it as the support system between sessions. The courses teach you how to reinforce what your therapist is working on during the other 167 hours of the week.
+          </div>
+        </div>
+        <div class="faq-item" onclick="this.classList.toggle('faq-item--open')">
+          <button class="faq-item__question">
+            What ages is this for?
+            <span class="faq-item__toggle">+</span>
+          </button>
+          <div class="faq-item__answer">
+            Our content covers birth through age 6, with the most depth in the 18-month to 5-year range. The Milestone Mastery course is organized by age group so you can jump straight to what's relevant for your child.
+          </div>
+        </div>
+        <div class="faq-item" onclick="this.classList.toggle('faq-item--open')">
+          <button class="faq-item__question">
+            I'm not currently a Speech EZ client. Can I still join?
+            <span class="faq-item__toggle">+</span>
+          </button>
+          <div class="faq-item__answer">
+            Absolutely! The community is open to all families — you don't need to be a current therapy client. The courses and community resources are valuable for any parent supporting a child's speech development.
+          </div>
+        </div>
+        <div class="faq-item" onclick="this.classList.toggle('faq-item--open')">
+          <button class="faq-item__question">
+            How much time does this take?
+            <span class="faq-item__toggle">+</span>
+          </button>
+          <div class="faq-item__answer">
+            As much or as little as you want! Most parents spend 5-10 minutes a day on home practice using our strategies, and check in on the community a few times a week. Course lessons are 5-15 minutes each. It's designed to fit into busy family life.
+          </div>
+        </div>
+        <div class="faq-item" onclick="this.classList.toggle('faq-item--open')">
+          <button class="faq-item__question">
+            What if it doesn't work for us?
+            <span class="faq-item__toggle">+</span>
+          </button>
+          <div class="faq-item__answer">
+            You can cancel anytime with no questions asked. We also offer a 7-day free trial so you can explore everything before committing. If you're actively engaging with the content and not seeing results, Kelsey offers personal guidance during office hours.
+          </div>
+        </div>
+        <div class="faq-item" onclick="this.classList.toggle('faq-item--open')">
+          <button class="faq-item__question">
+            Is my information private?
+            <span class="faq-item__toggle">+</span>
+          </button>
+          <div class="faq-item__answer">
+            Yes. This is a <strong>private, members-only</strong> community. Nothing you post is visible to the public. We take your family's privacy seriously, and you control what you share.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="landing-cta" id="waitlist">
+      <h2 class="landing-cta__title">Be the first to join when we launch.</h2>
+      <p class="landing-cta__text">The Speech EZ Community is coming soon. Drop your email to reserve your founding member spot and get notified the moment we open doors.</p>
+      <form class="waitlist-form" id="cta-waitlist-form" onsubmit="handleWaitlist(event, this)" style="max-width: 480px; margin: 0 auto;">
+        <div style="display: flex; gap: 8px; flex-wrap: wrap; justify-content: center;">
+          <input type="email" name="email" placeholder="Enter your email" required class="waitlist-input" style="flex: 1; min-width: 220px; padding: 14px 18px; border-radius: var(--radius-lg); border: 2px solid rgba(255,255,255,0.3); background: rgba(255,255,255,0.15); color: white; font-size: 16px; font-family: var(--font-body);">
+          <button type="submit" class="btn btn--primary btn--lg" style="background: white; color: var(--color-primary); font-weight: 700;">Reserve My Spot →</button>
+        </div>
+        <p class="waitlist-msg" style="font-size: 13px; color: rgba(255,255,255,0.7); margin-top: 10px;">🔒 No spam. We'll only email you when we launch.</p>
+      </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="landing-footer">
+      <p class="landing-footer__text">© 2026 Speech EZ · Kelsey Timler, CCC-SLP · DFW, Texas</p>
+      <div class="landing-footer__links">
+        <a href="https://speechez.online" class="landing-footer__link">speechez.online</a>
+        <a href="#" class="landing-footer__link">Privacy Policy</a>
+        <a href="#" class="landing-footer__link">Terms of Service</a>
+        <a href="mailto:hello@speechez.online" class="landing-footer__link">Contact</a>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Scroll Animation Script -->
+  <script>
+    // Nav scroll effect
+    const nav = document.getElementById('landing-nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('landing-nav--scrolled', window.scrollY > 50);
+    });
+
+    // Scroll-triggered animations
+    const animateElements = document.querySelectorAll('.landing-animate');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('landing-animate--visible');
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+    animateElements.forEach(el => observer.observe(el));
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
+      link.addEventListener('click', (e) => {
+        const target = document.querySelector(link.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+
+    // Waitlist form handler
+    async function handleWaitlist(e, form) {
+      e.preventDefault();
+      const email = form.querySelector('input[name="email"]').value;
+      const btn = form.querySelector('button[type="submit"]');
+      const origText = btn.textContent;
+      btn.textContent = 'Joining...';
+      btn.disabled = true;
+
+      try {
+        const res = await fetch('https://speechez-contact.kelseytimler.workers.dev/subscribe', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ email, source: 'skool-waitlist' })
+        });
+        const data = await res.json();
+        if (data.ok) {
+          btn.textContent = '✓ You\'re on the list!';
+          btn.style.background = '#22c55e';
+          btn.style.color = 'white';
+          form.querySelector('input').style.display = 'none';
+          const msg = form.querySelector('.waitlist-msg');
+          if (msg) msg.textContent = '🎉 We\'ll email you as soon as we launch!';
+        } else {
+          btn.textContent = origText;
+          btn.disabled = false;
+          alert(data.error || 'Something went wrong. Please try again.');
+        }
+      } catch (err) {
+        btn.textContent = origText;
+        btn.disabled = false;
+        alert('Connection error. Please try again.');
+      }
+    }
+  </script>
+</body>
+</html>

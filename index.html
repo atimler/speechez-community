@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Speech EZ Community — Courses, Support & Growth</title>
+  <meta name="description" content="Join the Speech EZ community. Access exclusive speech therapy courses, live Q&As with Kelsey Timler, and connect with other families on the same journey.">
+  
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🗣️</text></svg>">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/community.css">
+  <link rel="stylesheet" href="css/classroom.css">
+  <link rel="stylesheet" href="css/calendar.css">
+  <link rel="stylesheet" href="css/leaderboard.css">
+  <link rel="stylesheet" href="css/admin.css">
+  <link rel="stylesheet" href="css/onboarding.css">
+</head>
+<body>
+  <div class="app" id="app">
+    <!-- Loading State -->
+    <div style="display: flex; align-items: center; justify-content: center; height: 100vh; width: 100vw;">
+      <div style="text-align: center;">
+        <div style="font-size: 48px; margin-bottom: 16px; animation: pulse 1.5s infinite;">🗣️</div>
+        <p style="font-family: 'Outfit', sans-serif; font-weight: 600; color: #2D3142;">Loading Speech EZ Community...</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts (order matters: state & utils first, then modules, then app) -->
+  <script src="js/state.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/community.js"></script>
+  <script src="js/classroom.js"></script>
+  <script src="js/calendar.js"></script>
+  <script src="js/leaderboard.js"></script>
+  <script src="js/members.js"></script>
+  <script src="js/admin.js"></script>
+  <script src="js/onboarding.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
